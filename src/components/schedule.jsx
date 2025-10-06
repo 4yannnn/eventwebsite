@@ -10,13 +10,6 @@ function schedule({ schedule }) {
                 </li>
             ))}
         </ul>
-        <ul>
-            {schedule.map((item, index) => (
-                <li key={index}>
-                    <strong>{item.time}</strong>: {item.activity}
-                </li>
-            ))}
-        </ul>
     </div>
   );
 }
